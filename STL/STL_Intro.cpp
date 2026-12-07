@@ -84,3 +84,4 @@ STL FUNCTION OBJECTS(FUNCTORS):
 - Logical function objects: logical_and, logical_or, logical_not, etc.
 
 */
+   
